@@ -1,0 +1,26 @@
+body {
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+}
+
+a {
+  color: #666666;
+}
+
+.logo {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  height: 40px;
+  margin: 0 auto;
+  display: block;
+  background-color: #f8f8f8;
+
+  &::before {
+    content: '(300x40)';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: #666666;
+    transform: translate(-50%, -50%);
+  }
+}
